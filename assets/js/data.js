@@ -110,6 +110,15 @@ window.SITE = {
       "tags": ["Game-Design"],
       "thumb": "devlog/Thumb/7.png",
       "summary": "포스트프로세싱 추가했고, 버튼이 테이블 led 가리던 불편한거 수정했습니다. 애니메이션을 자주 다뤄보지 않아서 시간이 오래 걸려습니다."
+    },
+    {
+      "no": 8,
+      "date": "2026-11-04",
+      "title": "설정창  UI 리디자인",
+      "project": "space-gamble",
+      "tags": ["Game-System", "Game-Design"],
+      "thumb": "devlog/Thumb/8.png",
+      "summary": "설정창  UI 너무 밤티나서 싹 바꿨습니다"
     }
   ]
 };
