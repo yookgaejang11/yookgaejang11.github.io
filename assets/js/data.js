@@ -2,10 +2,10 @@
    관리자 페이지(/admin/)에서 고치거나, 직접 고친 뒤 커밋해도 됩니다. */
 window.SITE = {
   "profile": {
-    "name": "",
+    "name": "육준서",
     "handle": "yookgaejang11",
-    "tagline": "",
-    "email": "",
+    "tagline": "함께  웃고 떠드는 게임을 만듭니다.",
+    "email": "yookprograming@gmail.com",
     "affiliation": "",
     "socials": [
       { "label": "GitHub", "url": "https://github.com/yookgaejang11" }
